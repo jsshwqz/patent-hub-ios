@@ -1,6 +1,6 @@
-# Patent Hub iOS 构建指南
+# InnoForge iOS 构建指南
 
-本文档介绍如何使用 Tauri v2 构建 Patent Hub 的 iOS 版本。
+本文档介绍如何使用 Tauri v2 构建 InnoForge 的 iOS 版本。
 
 ## 目录
 
@@ -116,7 +116,7 @@ AltStore 是目前最流行的 iOS 侧载工具，免费使用。
    - 从 AltServer 菜单选择「Install AltStore」-> 选择你的设备
    - 输入 Apple ID 和密码（用于签名）
 
-3. **安装 Patent Hub IPA**
+3. **安装 InnoForge IPA**
    - 在 iPhone 上打开 AltStore
    - 点击「My Apps」->「+」
    - 选择 `patent-hub-ios.ipa` 文件
@@ -168,7 +168,7 @@ open src-tauri/gen/apple/*.xcodeproj
 # 1. 选择项目 -> Signing & Capabilities
 # 2. 勾选 "Automatically manage signing"
 # 3. 选择你的 Team（Developer 账号）
-# 4. Bundle Identifier 设为 com.patenthub.app
+# 4. Bundle Identifier 设为 com.innoforge.app
 ```
 
 ### 3. 构建签名版本
@@ -180,7 +180,7 @@ open src-tauri/gen/apple/*.xcodeproj
 # 或使用命令行
 xcodebuild archive \
   -project src-tauri/gen/apple/*.xcodeproj \
-  -scheme "Patent Hub" \
+  -scheme "InnoForge" \
   -configuration Release \
   -archivePath build/PatentHub.xcarchive \
   -destination "generic/platform=iOS"
@@ -214,7 +214,7 @@ TestFlight 适合在正式上架前进行内测：
 ### Q: `cargo tauri ios init` 报错怎么办？
 
 确保：
-1. `src-tauri/tauri.conf.json` 中有正确的 `identifier`（如 `com.patenthub.app`）
+1. `src-tauri/tauri.conf.json` 中有正确的 `identifier`（如 `com.innoforge.app`）
 2. Xcode 命令行工具已安装：`xcode-select --install`
 3. iOS SDK 可用：`xcrun --sdk iphoneos --show-sdk-path`
 

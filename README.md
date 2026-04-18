@@ -1,10 +1,10 @@
-# Patent Hub iOS
+# InnoForge iOS
 
-Patent Hub 的 iOS 原生壳应用，用于将 Patent Hub Web 应用封装为 iOS 原生 App。
+InnoForge 的 iOS 原生壳应用，用于将 InnoForge Web 应用封装为 iOS 原生 App。
 
 ## 项目说明
 
-本仓库是 Patent Hub 的 iOS 独立仓库，包含 Xcode 项目和原生 Swift 代码。通过 WKWebView 加载 Patent Hub Web 应用，提供原生 iOS 体验。
+本仓库是 InnoForge 的 iOS 独立仓库，包含 Xcode 项目和原生 Swift 代码。通过 WKWebView 加载 InnoForge Web 应用，提供原生 iOS 体验。
 
 ## 构建指南
 

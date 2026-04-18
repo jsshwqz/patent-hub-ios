@@ -130,7 +130,7 @@
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
 				LIBRARY_SEARCH_PATHS = "$(inherited) $(PROJECT_DIR)/PatentHub/libs";
 				OTHER_LDFLAGS = "-lpatent_hub";
-				PRODUCT_BUNDLE_IDENTIFIER = com.patenthub.app;
+				PRODUCT_BUNDLE_IDENTIFIER = com.innoforge.app;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_OBJC_BRIDGING_HEADER = "PatentHub/PatentHub-Bridging-Header.h";
 				SWIFT_VERSION = 5.0;
@@ -147,7 +147,7 @@
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
 				LIBRARY_SEARCH_PATHS = "$(inherited) $(PROJECT_DIR)/PatentHub/libs";
 				OTHER_LDFLAGS = "-lpatent_hub";
-				PRODUCT_BUNDLE_IDENTIFIER = com.patenthub.app;
+				PRODUCT_BUNDLE_IDENTIFIER = com.innoforge.app;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_OBJC_BRIDGING_HEADER = "PatentHub/PatentHub-Bridging-Header.h";
 				SWIFT_VERSION = 5.0;

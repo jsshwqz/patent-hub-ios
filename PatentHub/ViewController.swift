@@ -7,8 +7,8 @@ class ViewController: UIViewController {
 
         // 启动 Rust 服务器
         let docs = FileManager.default.urls(for: .documentDirectory, in: .userDomainMask).first!
-        let dbPath = docs.appendingPathComponent("patent_hub.db").path
-        patent_hub_start_server(dbPath)
+        let dbPath = docs.appendingPathComponent("innoforge.db").path
+        innoforge_start_server(dbPath)
 
         // 等待服务器启动后加载 WebView
         DispatchQueue.main.asyncAfter(deadline: .now() + 1.5) {
